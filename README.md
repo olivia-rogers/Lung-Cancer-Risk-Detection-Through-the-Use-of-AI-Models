@@ -12,5 +12,5 @@ Lung_Cancer_Predition_Olivia_Rogers/ contains the processing of the Kaggle Lung 
 - SVC
 - Random Forest
 - MLP
-- 
+  
 Lung_Cancer_Predition_Web_Deployment_Olivia_Rogers/ contains the processing of the Kaggle Lung Cancer dataset, as well as the model initialization, and web deployment using NGrok. 
