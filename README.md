@@ -1,7 +1,4 @@
 # Lung-Cancer-Risk-Detection-Through-the-Use-of-AI-Models
-
-Paper Link :
-
 Overview:
 
 This repository contains all models, experiments, and results from the paper Lung Cancer Risk Detection Through the Use of AI Models. All models and experiments are implemented using Keras and Tensorflow. Below is the organization structure:
